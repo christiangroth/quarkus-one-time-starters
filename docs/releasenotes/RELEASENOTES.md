@@ -1,3 +1,11 @@
+# 0.8.1 (2026.12.14)
+
+## Bugfixes / Chore
+* Agent instructions consolidated into AGENTS.md, shared by all coding agents.
+
+
+
+---
 # 0.8.0 (2026.10.15)
 
 ## New Features
